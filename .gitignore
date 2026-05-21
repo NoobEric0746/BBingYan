@@ -1,0 +1,26 @@
+# Ignore
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Go
+bin/
+coverage.out
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Uploads / runtime storage
+storage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

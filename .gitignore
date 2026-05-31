@@ -8,6 +8,7 @@ dist/
 # Go
 bin/
 coverage.out
+*.exe
 
 # Env
 .env
@@ -16,6 +17,11 @@ coverage.out
 
 # Uploads / runtime storage
 storage/
+
+# Logs / runtime files
+*.log
+*.err.log
+*.pid
 
 # IDE
 .vscode/

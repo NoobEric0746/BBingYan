@@ -56,6 +56,22 @@ BBingYan/
 - `src/features/admin`：审核与分类管理
 - `src/shared`：通用组件、请求工具、类型、hooks
 
+## Current Frontend Status
+
+当前代码中的前端仍处于首版联调阶段：
+
+- 已完成首页主界面与基础视觉样式
+- 已完成注册、登录、发帖三个用户入口
+- 已完成与后端最小接口的请求联调
+- 当前界面逻辑主要集中在 `src/app/App.tsx`
+- `src/features/auth`、`src/features/posts`、`src/features/admin`、`src/shared` 目录已预留，后续建议逐步拆分页面、状态与请求逻辑
+
+后续建议：
+- 引入 `react-router-dom` 拆分独立页面
+- 抽离 API 请求层与 token 管理
+- 将表单逻辑迁移到 `features` 目录
+- 再接入管理后台与回复功能
+
 ## Search Strategy
 
 首版使用 PostgreSQL 原生能力：

@@ -1,0 +1,7 @@
+[GIN-debug] [ERROR] listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+panic: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+
+goroutine 1 [running]:
+main.main()
+	E:/work/bingyan/新人任务/BBingYan/backend/cmd/server/main.go:198 +0x606
+exit status 2

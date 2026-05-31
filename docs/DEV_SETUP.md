@@ -52,6 +52,15 @@ UPLOAD_DIR=./storage
 MAX_UPLOAD_SIZE_MB=5
 ```
 
+### Frontend
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8081/api/v1
+```
+
+说明：
+- 当前本地开发默认使用 `8081`，因为 `8080` 可能仍被旧版后端占用
+- 若新版后端已切回 `8080`，可同步修改该地址
+
 ## Recommended Startup Order
 
 1. 启动 PostgreSQL 和 Redis
@@ -71,10 +80,28 @@ docker compose up -d
 docker compose down
 ```
 
+## Current Local Debug Status
+
+当前仓库已完成一套最小联调链路：
+
+- 前端可执行注册
+- 前端可执行登录
+- 登录后可获取当前用户
+- 登录后可执行发帖
+- 前端可读取帖子列表
+
+当前限制：
+- 后端仍为内存存储，重启即清空数据
+- 尚未接入 PostgreSQL 持久化
+- 尚未接入 Redis refresh token
+- 尚未实现真正的 JWT 与 RBAC 中间件
+
 ## Next Recommended Files
 
 后续建议补齐：
 - `backend/.env.example`
 - `frontend/.env.example`
 - `backend/migrations/001_init.sql`
-- `backend/cmd/server/main.go`
+- `backend/internal/handlers/*.go`
+- `backend/internal/services/*.go`
+- `backend/internal/repository/*.go`
